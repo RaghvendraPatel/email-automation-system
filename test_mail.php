@@ -6,7 +6,7 @@ try{
 
     $mail = getMailer();
 
-    $mail->addAddress("r.patel6263@gmail.com");
+    $mail->addAddress("r.patel62@gmail.com");
 
     $mail->Subject = "Testing PHPMailer";
 
